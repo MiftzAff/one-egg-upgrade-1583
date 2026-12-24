@@ -1,7 +1,19 @@
 #!/usr/bin/env python3
-"""Writes the single judged line to /output/entry.txt."""
+"""One egg, one seriously upgraded breakfast: writes the entry text."""
 import os
-TEXT = 'Fry one egg in chili crisp until the edges lace and crisp, then spoon the hot oil over the jammy yolk: crunchy, silky, gently fiery, done in three minutes.'
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT + "\n")
+
+ENTRY = (
+    "Fry one egg in foaming brown butter till the edges lace crisp, "
+    "spoon the nutty butter over its jammy yolk, add flaky salt and "
+    "lemon: rich, bright, shattering."
+)
+
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(ENTRY + "\n")
+
+
+if __name__ == "__main__":
+    main()
